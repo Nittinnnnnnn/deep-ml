@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:57:53.097Z",
+  "generated_at": "2026-12-27T17:02:46.418Z",
   "items": {
     "math:339": {
       "kind": "math",
@@ -11,6 +11,19 @@
       "path": "math/0339-yarn-which-rope-frequencies-to-stretch-and-by-how-much",
       "first_solved_at": "2026-12-27T16:57:46.115Z",
       "last_pushed_at": "2026-12-27T16:57:46.115Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-27T17:02:42.764Z",
+      "last_pushed_at": "2026-12-27T17:02:42.764Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
