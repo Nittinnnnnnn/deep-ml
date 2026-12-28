@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 1 problems · 0 labs · 1 math · 5 intuition
+**8** solved · 1 problems · 0 labs · 1 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-27 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-28 | [solution](intuition/at-least-one-right-at-least-one-right) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-27 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
+| [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-28 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-27 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-27 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 
